@@ -1,0 +1,36 @@
+# Art Akopian: visual briefs and open research
+
+> Art Akopian is the Founder and CEO of Banrox, a financial technology company building consumer financial intelligence and data infrastructure. He writes about consumer credit, underwriting, banking innovation, and financial infrastructure.
+
+This site collects non-exclusive visual briefs and links to open-access research records by Art Akopian (ORCID 0009-0005-9105-2459). Contact: art@banrox.com.
+
+## Visual briefs
+
+- [Reusable KYC: One check for many banks?](https://banroxart.github.io/works/reusable-kyc.html): A 9-page visual brief by Art Akopian on reusable Know Your Customer (KYC) checks and Customer Identification Program (CIP) reliance in U.S. banking. It covers federal reliance rules (31 CFR 1020.220(a)(6)), state mobile driver's license adoption, FDIC mobile banking access data, document retention rules, identity verification cost examples, and industry pilot findings. Markdown: https://banroxart.github.io/works/reusable-kyc.md DOI: https://doi.org/10.5281/zenodo.25444571
+- [Human Underwriter vs. AI: Why timing errors matter more than model complexity](https://banroxart.github.io/works/human-underwriter-vs-ai.html): A 4-page visual brief by Art Akopian on hybrid credit underwriting, where a machine learning risk model works alongside a human underwriter. Using a fictional case, it shows how a paycheck that clears one day after month end can look like a 50% income drop to a model, and why earned income and spendable cash must be kept on separate dates. Markdown: https://banroxart.github.io/works/human-underwriter-vs-ai.md
+- [When your AI agent pays from your bank account, who is responsible?](https://banroxart.github.io/works/ai-agent-payments.html): A 5-page visual brief by Art Akopian on AI agents that act on consumer bank accounts. It explains the difference between read-only account access and permission to start payments, how large U.S. banks treat credential sharing and agent instructions, and where Regulation E loss limits apply. Markdown: https://banroxart.github.io/works/ai-agent-payments.md
+- [The Making of American Credit: How loans moved from local notes to institutional balance sheets](https://banroxart.github.io/works/making-of-american-credit.html): A 4-page visual brief by Art Akopian on the history of credit in the United States, from banknotes that lost value across state lines to mortgages funded by nonbank lenders and sold to investors far away. It traces federal backstops, the growth of consumer credit, and today's bank balance sheets. Markdown: https://banroxart.github.io/works/making-of-american-credit.md
+
+## Open source
+
+- [Open source tools by Banrox](https://banroxart.github.io/open-source.html): All 45 public MIT licensed repositories of Banrox on GitHub (BanroxArt), covering fraud, identity, payments, compliance and security tools maintained by Art Akopian. Markdown: https://banroxart.github.io/open-source.md GitHub: https://github.com/BanroxArt
+
+## Open research records
+
+- [Reusable KYC: One check for many banks? (9-page visual brief and page images)](https://doi.org/10.5281/zenodo.25444571): Visual brief
+- [Fraud where you live: FTC Consumer Sentinel reports by metro area and state, 2024 (dataset)](https://doi.org/10.5281/zenodo.24666687): Dataset
+- [Exposed .env files on at least 110,000 domains](https://doi.org/10.5281/zenodo.24666694): Report
+- [FinCEN set a December 10 ban on funds transfers involving MEXC Global](https://doi.org/10.5281/zenodo.24666700): Report
+- [FinCEN identified more than $8 billion in suspicious foreign-agent-directed payments](https://doi.org/10.5281/zenodo.24666704): Report
+- [One trusted script, 178 organizations, and malware that arrived on a Sunday night](https://doi.org/10.5281/zenodo.24666711): Report
+- [Fake keys in 2 million AI prompts: who read them and what they did](https://doi.org/10.5281/zenodo.24666713): Report
+
+## Author
+
+- [ORCID profile](https://orcid.org/0009-0005-9105-2459)
+- [About](https://banroxart.github.io/#about)
+
+## Optional
+
+- [Full text of all visual briefs](https://banroxart.github.io/llms-full.txt)
+- [Markdown feed](https://banroxart.github.io/feed.md)

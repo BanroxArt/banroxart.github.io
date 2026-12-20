@@ -1,0 +1,24 @@
+cff-version: 1.2.0
+message: If you use this site or its briefs, please cite it using these metadata.
+type: dataset
+title: "Art Akopian: visual briefs and open research on consumer credit and banking"
+abstract: >-
+  Static site collecting visual briefs and open research links by Art Akopian, Founder and CEO of
+  Banrox, on consumer credit, underwriting, identity checks and payments, together with a list of the
+  public open source repositories of Banrox on GitHub.
+authors:
+  - family-names: Akopian
+    given-names: Art
+    affiliation: Banrox Inc.
+    orcid: "https://orcid.org/0009-0005-9105-2459"
+url: https://banroxart.github.io/
+repository-code: https://github.com/BanroxArt/banroxart.github.io
+license: CC-BY-4.0
+date-released: 2026-12-20
+keywords:
+  - consumer-credit
+  - underwriting
+  - reusable-kyc
+  - payments
+  - financial-infrastructure
+  - fraud-prevention

@@ -1,0 +1,39 @@
+# When your AI agent pays from your bank account, who is responsible?
+
+By Art Akopian, Founder and CEO of Banrox
+
+A 5-page visual brief by Art Akopian on AI agents that act on consumer bank accounts. It explains the difference between read-only account access and permission to start payments, how large U.S. banks treat credential sharing and agent instructions, and where Regulation E loss limits apply.
+
+PDF: https://banroxart.github.io/assets/files/AI-Agent-Payments-Art-Akopian.pdf
+
+## Questions this brief answers
+
+### Who pays if an AI agent makes a payment mistake?
+
+It depends on permission and the bank's terms. Some bank agreements say customers may be responsible for activity they permitted, to the extent allowed by law, while federal law limits losses on covered unauthorized transfers.
+
+## Full text of the pages
+
+### Page 1
+
+U.S. CONSUMER BANKING 16 DEC 2026 When your AI agent pays from your bank account, who is responsible? You may have to cover an agent’s mistake if you gave it permission to pay. Federal law limits your losses on covered unauthorized transfers. PAST BILLS AI FORECAST READ-ONLY ACCESS $84 $72 average $78 $0 $90 sent $81 $96 $87 $56 $70 $84 $98 $112 Example You ask for an estimate of your next electric bill. The agent can only read your data. SATURDAY, DECEMBER 19, 2026 PNC’s new terms take effect PNC lets certain outside AI tools read your account data. They cannot pay bills through that connection. Under the new terms, agent payments need PNC’s express permission. Never share your bank login or a one-time code. Call your bank right away if you see a transfer you didn’t approve. SOURCES PNC Digital Services Agreement, pp. 8 to 10 By Art Akopian LinkedIn PNC guidance, Dec. 14 Regulation E, § 1005.6 linkedin.com/in/art-akopian-4b7b9b287/
+
+### Page 2
+
+U.S. CONSUMER BANKING 16 DEC 2026 BANK TERMS What changes at PNC? You ask an AI assistant to estimate next month’s electric bill. The assistant looks at six payments and suggests $84. Then you type “Go ahead and pay it.” What happens next? WHAT PNC PERMITS TODAY AS OF DEC. 16 Account data you agree to share Payment request stops here PNC account Outside AI tool On December 14, PNC said it already lets certain tools see transaction history. You sign in directly with PNC and choose what to share. Today, those tools cannot move money through that connection. The December 19 agreement bars you from letting an agent request or send a payment unless PNC expressly allows it for that service. It also bars sharing your user ID, password or one-time code with the agent. PNC says you may be liable for activity you allow in breach of its rules, even if the agent exceeds your instructions. That clause applies only as far as the law permits. A saved card is a separate risk. An agent you let shop on a retailer’s website could use a card on file there without going through PNC’s banking app. How Wells Fargo handles instructions Wells Fargo says it can treat an agent’s instructions as yours if you gave the agent login access or authorized it to act, subject to applicable law. It also tells customers to keep proof when they revoke permission and to notify the bank. SOURCES PNC agreement, pp. 8 to 10 By Art Akopian LinkedIn PNC guidance Wells Fargo, § 15 Pittsburgh Business Times via WPXI 02 / 05
+
+### Page 3
+
+U.S. CONSUMER BANKING 16 DEC 2026 THE CALCULATION Can the agent pay $84? Suppose you set a $92 limit for one electric bill. The forecast comes in at $84. What else does the agent need before it can pay? A FICTIONAL FORECAST P(X ≤ $92) ≈ 0.841 $84 mean 84.1% $92 limit at or below $92 15.9% above $92 $56 $68 $76 $84 $92 $100 $112 Six bills total $504. The average is $504 ÷ 6 = $84. For illustration, let the next bill X follow a normal distribution with a mean of $84 and a standard deviation of $8. The blue area gives the probability that the bill will fit your budget. The actual amount could still be higher. When the bill arrives BANK ALLOWS IT YOU ALLOW IT ILLUSTRATIVE PAYMENT RULE ACTUAL BILL DECISION No Yes $84 Stop Yes No $84 Stop Yes Yes $96 Stop Yes Yes $84 Pay $84 In this example, the bank and the customer must both allow the payment, and the actual bill must fit the limit. At PNC today, a tool with read-only access stops at the first check, even if you type “pay it.” SOURCES PNC guidance on account access By Art Akopian LinkedIn PNC agreement, p. 9 Agent authority, Venable, Dec. 3 03 / 05
+
+### Page 4
+
+U.S. CONSUMER BANKING 16 DEC 2026 REGULATION E Who sent the $84? For electronic transfers from a U.S. personal checking account, start by comparing the instruction you gave with the debit that posted. You approved the payment You checked the bill and sent $84 to the utility in your bank’s app. If the agent gave you bad advice, that alone doesn’t make your payment unauthorized. Ask the utility about a billing mistake. The bank posted two debits You sent one payment. Your statement shows two completed debits of $84 each. Report the extra $84 as a possible transfer error. Regulation E covers incorrect transfers as well as unauthorized ones. A stranger sent the money Someone stole your login and sent $84 to their own account. You gave no permission and received no benefit. That fits the federal definition of an unauthorized transfer. Reporting quickly can limit your loss. What if the agent ignores your $92 limit? Suppose a $96 debit appears. Ask the bank what amount it received in the payment order. If the order said $84 and the bank debited $96, report the discrepancy. If the order said $96, check the authority you gave the agent. If you give someone your debit card and permission to pay, Regulation E generally holds you responsible even if they exceed your limit, until you tell the bank their authority has ended. How that rule applies to software is unsettled. A bank contract cannot raise your liability above federal limits for a covered unauthorized transfer. SOURCES Regulation E, § 1005.2(m) By Art Akopian LinkedIn § 1005.6 and commentary § 1005.11 Venable on AI and authority 04 / 05
+
+### Page 5
+
+U.S. CONSUMER BANKING 16 DEC 2026 REPORTING AN ERROR How to dispute a transfer Call the number on your bank statement right away. Give your name, identify the account and explain what went wrong. If you see a duplicate debit, spell out which payment you approved. “I authorized one $84 payment to the electric company on December 15. Two $84 debits posted that day. Please investigate the second one.” Which deadlines apply? U.S. CONSUMER ACCOUNTS 2 Lost or stolen card or PIN 60 Error on a statement 10 Bank investigation business days calendar days business days Report within two business days of learning of the loss or theft. This generally caps liability for related unauthorized transfers at $50. Waiting longer can raise it to $500. The bank generally must receive your report within 60 days after it sends the first statement showing the error. Delay can leave you liable for later losses the bank could have prevented. A bank generally has 10 business days to decide. It can usually take up to 45 days with temporary credit. If asked, confirm your report in writing within 10 business days of your call to protect your eligibility for that credit. Keep the instructions and revoke access Save the prompt, receipt and permissions. In PNC Mobile, go to Profile, then Security, then Apps with Access. Unlink the tool and tell the bank. Removing access may leave an accepted payment in place. If the bank finds no error, ask for the documents it used. SOURCES CFPB reporting guide By Art Akopian LinkedIn Regulation E, § 1005.6 § 1005.11 PNC Mobile PNC agreement, p. 10 05 / 05
+
+## About the author
+
+Art Akopian is the Founder and CEO of Banrox, a financial technology company building consumer financial intelligence and data infrastructure. He writes about consumer credit, underwriting, banking innovation, and financial infrastructure.
